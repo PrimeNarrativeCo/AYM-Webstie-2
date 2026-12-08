@@ -1,0 +1,74 @@
+AGAPE YOUTH MOVEMENT — DIRECTOR FEEDBACK + PROGRAMME FACTSHEETS BUILD
+
+Updated directly from the supplied AYMDRAFT1-derived website file. Existing page structure, embedded visual system, navigation and working scripts were retained.
+
+Newly integrated:
+- “Our Impact & Stories” section with three YouTube preview cards, thumbnails, play overlays and external links.
+- RCL Capacity Building & Mentorship programme section, based on the supplied RCL Support factsheet.
+- Online Child Safety Programme section, based on the supplied online child safety factsheet.
+- Extracted authentic programme photographs from the two supplied PDFs and included them in /assets.
+- Added links to the RCL Summit video, RCL G20 / Intergenerational Dialogue video, and the Google Drive supporting resource.
+- Added a homepage impact-section link to the new impact showcase.
+
+Source-grounded details:
+- RCL Support Project duration: ongoing since 2017.
+- RCL partners listed in its factsheet: Agape Youth Movement; DBE provincial and district level; NECT; UNICEF; Cyril Ramaphosa Foundation.
+- Online Child Safety factsheet statistics: 55 SGBs trained; 2,229 Grade 8 learners trained with RCLs as of August 2024.
+- Online child safety geographic focus: North West, Limpopo and Mpumalanga.
+- Online Child Safety factsheet partnership list includes UNICEF, DBE, Department of Communications and Digital Technologies, and GCIS.
+- Web Ranger partners and Media Monitoring Africa were not listed as confirmed partners because the factsheet marks them with question marks.
+- The 2,229 learner figure is explicitly dated August 2024 and is not presented as a current total.
+
+Verification / outstanding:
+1. The exact YouTube title for video ID AsGRorlSRdQ could not be verified through accessible YouTube metadata. The card is therefore labelled “Agape Youth Movement” and explicitly avoids inventing a title.
+2. The Google Drive resource link is included as requested; its contents were not independently accessible for extraction.
+3. YouTube thumbnails are loaded from YouTube's public thumbnail endpoint. They require an internet connection.
+4. No new partner logos were invented or approximated. Official logo artwork/permission is still needed for any additional logos.
+5. This is a static website build. Existing contact-form email fallback remains unchanged; a server-side form service is still required for guaranteed automatic delivery.
+
+Files:
+- index.html
+- assets/rcl-p1-img1.jpeg
+- assets/rcl-p2-img1.jpeg
+- assets/safety-p1-img1.jpeg
+- assets/safety-p1-img2.jpeg
+- assets/safety-p2-img1.png
+
+
+DECEMBER 8, 2026 — LEARNER PHOTOGRAPHY, SUPPLIED VIDEOS AND HEADER REFINEMENTS
+
+Additional changes:
+- Replaced the floating, inset, rounded navigation treatment with a full-width, straight rectangular white header.
+- Preserved the existing Agape logo, navigation links, search, RCL Hub link, partner CTA, and mobile menu button markup/functionality.
+- Added a learner workshop photograph to the homepage field feature.
+- Added a learner portrait to Youth Participation & Engagement.
+- Added a second learner portrait to the RCL Capacity Building & Mentorship section.
+- Included the two newly supplied MP4 videos in Our Impact & Stories as native video players with controls, poster frames, and preload disabled. They do not autoplay.
+- Kept the images and videos local in the assets directory, so they are bundled with the website and do not depend on external video hosting.
+
+New user-supplied assets:
+- assets/aym-classroom-rcl-workshop.jpeg
+- assets/aym-learner-portrait-rcl.jpeg
+- assets/aym-learner-portrait-2.jpeg
+- assets/aym-leadership-is-video.mp4
+- assets/aym-why-your-voice-matters.mp4
+- assets/aym-leadership-is-poster.jpg
+- assets/aym-voice-matters-poster.jpg
+
+Validation performed:
+- Confirmed the rectangular header markup and existing navigation/mobile menu elements remain present.
+- Confirmed all newly referenced image and video assets exist.
+- Confirmed the two video players have controls and no autoplay attribute.
+- Existing duplicate SVG IDs home__bulbG and home__baseG were already present in the source and were not changed.
+- This is a static code/asset validation; final browser QA on actual desktop and mobile devices is still recommended.
+
+
+DECEMBER 8, 2026 — ADDITIONAL TEAM, STAKEHOLDER AND CLASSROOM PHOTOGRAPHS
+
+Four additional user-supplied photographs have been added:
+- assets/aym-stakeholder-planning-meeting.jpeg — added to About / Our Team to illustrate planning and collaboration.
+- assets/aym-agape-team-photo.jpeg — added to About / Our Team to introduce the Agape team and collaborators.
+- assets/aym-department-basic-education-engagement.jpeg — added to Partners to illustrate institutional and education-sector engagement.
+- assets/aym-classroom-teaching-session.jpeg — added to the National Inclusive Safer Schools Programme page to show an educator engaging learners.
+
+All four are locally bundled, use responsive image layouts, and include descriptive alt text. No identities or personal details have been added to the captions.
